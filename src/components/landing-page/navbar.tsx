@@ -23,7 +23,7 @@ export default function NavbarLandingPage() {
       </ul>
 
       <div className="flex w-40 justify-end">
-        <Link href="/login" className="font-syne text-lg uppercase">
+        <Link href="/login" className="font-syne bg-putih px-4 py-2  text-hitam hover:bg-merah hover:text-putih text-base uppercase duration-200">
           Get Started
         </Link>
       </div>

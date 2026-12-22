@@ -1,7 +1,7 @@
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { logout } from "../(auth)/actions";
-
+import NavbarDashboard from "@/components/dashboard/NavbarDashboard";
 export default async function DashboardLayout({
   children,
 }: {
@@ -16,11 +16,11 @@ export default async function DashboardLayout({
   return (
     <>
       <header className="topbar">
-        <strong>TryOnFit</strong>
-        <span>{user.email}</span>
+        <NavbarDashboard />
+        {/* <span>{user.email}</span>
         <form action={logout}>
           <button>Keluar</button>
-        </form>
+        </form> */}
       </header>
       {children}
     </>

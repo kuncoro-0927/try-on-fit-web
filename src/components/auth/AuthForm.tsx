@@ -72,7 +72,7 @@ export default function AuthForm({ mode, action }: Props) {
               </h1>
               <form
                 action={formAction}
-                className="auth-form text-sm p-8 border-y border-white rounded-2xl   bg-white/20 backdrop-blur-lg"
+                className="auth-form text-sm p-8 border-y border-white rounded-2xl   bg-white/15 backdrop-blur-lg"
               >
                 <p className="text-center w-full font-normal text-putih">
                   Hello again! <br /> Welcome back You've been missed.
@@ -160,9 +160,8 @@ export default function AuthForm({ mode, action }: Props) {
                   </span>
 
                   <Link href={isLogin ? "/register" : "/login"}>
-                    <span className="text-merah">
-                      {" "}
-                      {isLogin ? "Daftar" : "Masuk"}
+                    <span className="text-merah hover:brightness-135 duration-200">
+                      {isLogin ? "Register" : "Login"}
                     </span>
                   </Link>
                 </p>
